@@ -1,0 +1,19 @@
+{
+    "name": "Özak TV Üretimi Barkod Takibi",
+    "short_name": "TV Üretim Takip",
+    "start_url": "/TV_V2/",
+    "scope": "/TV_V2/",
+
+    "display": "standalone",
+    "background_color": "#0175C2",
+    "theme_color": "#0175C2",
+    "description": "Özak Elektronik TV üretim sürecinde barkod takibi ve Excel raporlama sistemi.",
+    "orientation": "portrait-primary",
+    "prefer_related_applications": false,
+    "icons": [
+        { "src": "icons/Icon-192.png", "sizes": "192x192", "type": "image/png" },
+        { "src": "icons/Icon-512.png", "sizes": "512x512", "type": "image/png" },
+        { "src": "icons/Icon-maskable-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable" },
+        { "src": "icons/Icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+    ]
+}
